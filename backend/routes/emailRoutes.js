@@ -23,14 +23,15 @@ router.post("/send", async (req, res) => {
       text: body,
     });
 
-    const emailRecord = new Email({
-      subject,
-      body,
-      recipients,
-      status: "Success",
-    });
+    // const emailRecord = new Email({
+    //   subject,
+    //   body,
+    //   recipients,
+    //   status: "Success",
+    // });
 
-    await emailRecord.save();
+    // await emailRecord.save();
+
 
     res.status(200).json({
       message: "Emails Sent Successfully",
